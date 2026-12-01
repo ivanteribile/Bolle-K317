@@ -19,7 +19,7 @@ input,select,textarea{font:inherit;color:var(--tx);background:var(--card);border
 .bd{font-size:12px;font-weight:700;border-radius:20px;padding:3px 9px;color:#fff;white-space:nowrap}
 .p{background:var(--ok)}.n{background:var(--ko)}.i{background:var(--wa)}
 .sa{width:44px;height:44px;flex:none;border-radius:50%;border:2px solid #fff;background:#3a3f47;color:#fff;font-size:22px;line-height:1;padding:0}.sa:active{background:#fff;color:#3a3f47}.more{width:100%;padding:12px;border-radius:10px;border:1px dashed var(--bd);background:none;color:var(--mu)}
-#ed,#st,#rg,#im,#mr,#sc,#op,#ya,#ck,#bu,#gi,#sto,#xi{position:fixed;inset:0;background:var(--bg);overflow:auto;z-index:10;padding:calc(env(safe-area-inset-top,0px) + 8px) 12px calc(env(safe-area-inset-bottom,0px) + 24px);display:none}
+#ed,#st,#rg,#im,#mr,#sc,#op,#ya,#ck,#bu,#gi,#sto,#xi,#mpv{position:fixed;inset:0;background:var(--bg);overflow:auto;z-index:10;padding:calc(env(safe-area-inset-top,0px) + 8px) 12px calc(env(safe-area-inset-bottom,0px) + 24px);display:none}
 .in{max-width:720px;margin:0 auto}.top{display:flex;align-items:center;gap:8px;margin-bottom:8px}.top button{background:none;border:0;color:var(--ac);font-size:16px;padding:8px 0}
 .card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px;margin-bottom:10px}
 .card h3{margin:0 0 4px;font-size:15px}.mu{color:var(--mu);font-size:13px}
@@ -63,12 +63,15 @@ details summary{cursor:pointer;color:var(--ac);font-size:14px;margin-top:6px}det
 #mn .mnl{grid-template-columns:1fr 1fr;gap:8px}#mn .mi{padding:12px 10px;font-size:14px;line-height:1.25}
 #sto{z-index:12}#nch{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}#nch button{padding:6px 10px;border-radius:14px;border:1px solid var(--bd);background:var(--card);color:var(--tx);font-size:13px}.zin{display:flex;gap:6px;margin-top:6px;width:100%}.zin input{flex:1}
 #mn .mg{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--mu);margin:12px 0 6px}#mn .mnl{margin-bottom:2px}.xg{display:block;background:var(--card);border:1px solid #8884;border-left:5px solid var(--ko);border-radius:10px;padding:10px 12px;margin:0 0 10px}.xg.rs{opacity:.6;border-left-color:var(--mu)}.xg .xh b{display:block;font-size:16px}.xg .xh small{display:block;color:var(--mu);font-size:12px;margin-top:2px}.xg .xb{margin:8px 0 2px}.xg .xbg{display:inline-block;font-size:11px;font-weight:800;border-radius:6px;padding:2px 7px;margin:0 6px 4px 0;color:#fff;background:var(--mu)}.xg .xbg.n{background:#c62828}.xg .xbg.i{background:#e65100}.xg .xn{font-size:16px;line-height:1.35;font-weight:600;margin:4px 0 10px;white-space:pre-wrap}.xg .xn.no{font-weight:400;color:var(--mu);font-size:14px}.xg .xa{display:flex;gap:8px}.xg .xa button{flex:1;width:auto;height:auto;border-radius:10px;border:1px solid #8886;background:var(--card);color:var(--tx);font-size:14px;font-weight:600;padding:10px}.xg .xa button.pr{background:var(--ko);color:#fff;border-color:var(--ko)}#bn5{display:none;width:100%;margin:0 0 8px;padding:10px 12px;border-radius:10px;border:1px solid var(--ko);background:var(--card);color:var(--tx);font-size:14px;font-weight:600;text-align:left}#bn3{display:none;width:100%;margin:0 0 8px;padding:10px 12px;border-radius:10px;border:1px solid var(--ko);background:var(--card);color:var(--tx);font-size:14px;font-weight:600;text-align:left}
+.mpk{width:100%;padding:12px 4px;font-size:16px;font-weight:700;border-radius:10px;border:2px solid var(--bd);background:var(--card);color:var(--tx);min-height:48px;margin-top:4px}.mpk.on{background:var(--ok);border-color:var(--ok);color:#fff}
+.mpi{border-top:1px solid var(--bd);padding:10px 0 8px}.mpg{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:6px}.mpg input{width:100%;box-sizing:border-box;margin-top:4px;font-size:15px;padding-left:8px;padding-right:8px}
 </style></head><body>
 <header><h1><svg class="lg" viewBox="0 0 512 512" aria-hidden="true"><rect width="512" height="512" rx="96" fill="#E4413A"/><path d="M168 120h108c84 0 132 56 132 136s-48 136-132 136H168z M236 180v152h36c46 0 70-30 70-76s-24-76-70-76z" fill="#fff" fill-rule="evenodd"/></svg><span>Bolle K317<small>Dussmann · C.C. Belpo, San Rocco al Porto</small></span></h1><button class="hb" id="bq" style="display:none"></button><button class="hb" id="bmn">☰ Menu</button></header>
 <main><button id="bn2"></button><button id="bn3"></button><button id="bn5"></button><div class="tabs" id="tb"></div><div class="tool"><input id="q" type="search" placeholder="Cerca…"><button id="ft">Filtri</button><button id="sm">☑</button></div>
 <div class="fpanel" id="fpn" hidden><select id="fi"></select><select id="ff"></select><select id="fc"></select><input type="month" id="fm" title="Mese"><button id="fo">Mese attuale</button></div>
 <div class="selbar" id="sl" hidden><span id="sn"></span><button id="sx">Tutte</button><button id="sg" class="pr" hidden>Compila</button></div><div id="ls"></div><p class="mu" id="cn"></p></main>
 <div id="xi"><div class="in"><div class="top"><button id="xib">‹ Indietro</button></div><div id="xic"></div></div></div>
+<div id="mpv"><div class="in"><div class="top"><button id="mpb">‹ Indietro</button></div><div id="mpc"></div></div></div>
 <div id="sc"><div class="in"><div class="top"><button class="xb" data-c="sc">‹ Indietro</button></div>
 <div class="card"><h3>Scadenze</h3><div class="mu">Bolle arretrate e in scadenza nei prossimi 7 giorni. Tocca per compilare.</div></div><div id="scl"></div></div></div>
 <div id="op"><div class="in"><div class="top"><button class="xb" data-c="op">‹ Indietro</button></div>
@@ -89,7 +92,7 @@ details summary{cursor:pointer;color:var(--ac);font-size:14px;margin-top:6px}det
 <div class="card"><h3 id="stot">Storico componente</h3><div class="mu" id="sts"></div><div id="stf" style="display:flex;gap:6px;flex-wrap:wrap;margin-top:8px"></div></div><div id="stl"></div></div></div>
 <div id="mn"><div class="sheet"><h3>Menu</h3>
 <div class="mg">Registro e report</div><div class="mnl"><button class="mi" id="br">📒 Registro manutenzioni</button><button class="mi" id="bmo">📊 Riepilogo mensile</button><button class="mi" id="mya">📈 Riepilogo annuale</button></div>
-<div class="mg">Lavoro</div><div class="mnl"><button class="mi" id="mgi">🚶 Giro del giorno</button><button class="mi" id="msc">📅 Scadenze</button><button class="mi" id="mop">🚩 Segnalazioni aperte</button><button class="mi" id="mxi">📋 Chiusura interventi</button></div>
+<div class="mg">Lavoro</div><div class="mnl"><button class="mi" id="mgi">🚶 Giro del giorno</button><button class="mi" id="msc">📅 Scadenze</button><button class="mi" id="mop">🚩 Segnalazioni aperte</button><button class="mi" id="mxi">📋 Chiusura interventi</button><button class="mi" id="mmp">🔧 Prove motopompe</button></div>
 <div class="mg">Drive e dati</div><div class="mnl"><button class="mi" id="msy">↻ Sincronizza con Drive</button><button class="mi" id="bm">⬇ Carica bolle da Drive</button><button class="mi" id="mck">🔎 Controllo dati</button><button class="mi" id="mbu">💾 Copia di sicurezza</button></div>
 <div class="mg">Impostazioni</div><div class="mnl"><button class="mi" id="bs">⚙ Firme e dati</button></div>
 <div id="hl"></div><button id="mnx" style="width:100%;padding:12px;border:0;background:none;color:var(--mu)">Chiudi</button></div></div>
@@ -599,7 +602,7 @@ async function flush(){
     let mcp=null;try{mcp=await claude.use('mcp')}catch(e){}if(!mcp)return;
     if(S.pdel&&S.pdel.length){const keep=[];for(const it of S.pdel){try{await trashDrive(mcp,it)}catch(e){keep.push(it)}}S.pdel=keep;save()}
     if(!items.length)return;
-    let ok=0;for(const it of items){try{await toDrive(mcp,it);await qdel(it.key);const rr=rrow.get(it.key);if(!it.legacy&&S.done[it.key]){if(rr)setFn(rr,it.fn);else S.done[it.key].fn=it.fn}mark(it.key,1);ok++}catch(e){break}}
+    let ok=0;for(const it of items){try{await toDrive(mcp,it);await qdel(it.key);if(it.mp){mpMark(it.mpid,1,it.fn);ok++;continue}const rr=rrow.get(it.key);if(!it.legacy&&S.done[it.key]){if(rr)setFn(rr,it.fn);else S.done[it.key].fn=it.fn}mark(it.key,1);ok++}catch(e){break}}
     if(ok)msg(ok+(ok>1?' bolle in coda salvate':' bolla in coda salvata')+' su Drive ✓')
   }finally{busy=false;refreshQ()}}
 $('bq').onclick=()=>flush();window.addEventListener('online',()=>flush());
@@ -856,6 +859,7 @@ async function regInit(){
   $('rs').textContent=DBR?'Salvato su Drive: lo ritrovi da qualsiasi dispositivo.':'Salvato solo su questo telefono.';
   if(!DBR)return;
   try{ciDbInit()}catch(e){}
+  try{mpDbInit()}catch(e){}
   if(!rows.length)DBR.collection('catalogo').onSnapshot(catFromDb,()=>{});
   else{let cd=0;DBR.collection('catalogo').onSnapshot(s=>{if(!cd&&s.empty&&rows.length){cd=1;catToDb()}},()=>{})}
   DBR.collection('registro').onSnapshot(snap=>{let ch=false;
@@ -1029,7 +1033,7 @@ $('bur').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)re
   await bkApply(o)};
 async function bkApply(o){
   const od=o.S.done||{};Object.keys(od).forEach(id=>{const c=S.done[id];if(!c||(od[id].dt||'')>(c.dt||''))S.done[id]=od[id]});
-  Object.keys(o.S).forEach(k=>{if(['done','reg','lb'].includes(k))return;if(Array.isArray(o.S[k])){const cur=Array.isArray(S[k])?S[k]:[];if(k=='ci'){o.S.ci.forEach(c=>{if(c&&!cur.some(x=>x&&x.id==c.id))cur.push(c)})}else{const seen=new Set(cur.map(x=>JSON.stringify(x)));o.S[k].forEach(x=>{const j=JSON.stringify(x);if(!seen.has(j)){seen.add(j);cur.push(x)}})}S[k]=cur;return}if(S[k]==null||S[k]===''||typeof S[k]=='object')S[k]=typeof S[k]=='object'&&S[k]&&typeof o.S[k]=='object'?Object.assign({},o.S[k],S[k]):o.S[k]});if(o.CAT&&o.CAT.f){CAT.f=o.CAT.f;CAT.d=o.CAT.d;saveCat()}
+  Object.keys(o.S).forEach(k=>{if(['done','reg','lb'].includes(k))return;if(Array.isArray(o.S[k])){const cur=Array.isArray(S[k])?S[k]:[];if(k=='ci'||k=='mp'){o.S[k].forEach(c=>{if(c&&!cur.some(x=>x&&x.id==c.id))cur.push(c)})}else{const seen=new Set(cur.map(x=>JSON.stringify(x)));o.S[k].forEach(x=>{const j=JSON.stringify(x);if(!seen.has(j)){seen.add(j);cur.push(x)}})}S[k]=cur;return}if(S[k]==null||S[k]===''||typeof S[k]=='object')S[k]=typeof S[k]=='object'&&S[k]&&typeof o.S[k]=='object'?Object.assign({},o.S[k],S[k]):o.S[k]});if(o.CAT&&o.CAT.f){CAT.f=o.CAT.f;CAT.d=o.CAT.d;saveCat()}
   for(const x of o.REG){REG[x.key]=x;if(DBR){try{await DBR.collection('registro').doc(x.key).set(JSON.parse(JSON.stringify(x)))}catch(z){}}else{S.reg=S.reg||{};S.reg[x.key]=x}}
   save();buildRows();setFilters();list();sig();try{catToDb()}catch(e){}msg('Ripristino completato ✓')}
 /* 6. Più tecnici */
@@ -1633,5 +1637,280 @@ $('icc').onclick=async()=>{const st=$('ich');st.textContent='Leggo le cartelle�
 /* foto: i pulsanti Scatta e Galleria usano lo stesso gestore */
 $('fpc').onchange=function(e){const h=$('fp').onchange;return h&&h.call(this,e)};
 $('tgg').onchange=function(e){const h=$('tgf').onchange;return h&&h.call(this,e)};
+/* ===== PROVE MOTOPOMPE SETTIMANALI · definizione voci e disegno del PDF (stile della bolla ordinaria) ===== */
+/* Voci tratte dalle schede settimanali Antincendio · Gruppo pressurizzazione: n.1 (controlli), n.105 (avviamento automatico), n.53 (riavvio motore diesel).
+   c:1 = voce unica per tutto l'impianto; senza c = una casella (e un valore) per ciascuna delle 3 motopompe. */
+const MPN=3;
+const MPI=[
+ {s:'A',t:'CONTROLLI (scheda 1)'},
+ {k:'a1',c:1,t:'Letture di pressione dei manometri dell’acqua e dell’aria (impianto, condotte principali, serbatoi a pressione)',f:[['aq','Acqua','bar'],['ar','Aria','bar'],['sp','Serbatoio','bar']]},
+ {k:'a2',c:1,t:'Livelli dell’acqua nei bacini di accumulo e nei serbatoi (adescamento pompa, serbatoi a pressione)',f:[['va','Vasca',''],['ad','Adescamento','']]},
+ {k:'a3',c:1,t:'Posizione corretta di tutte le valvole principali di intercettazione'},
+ {s:'B',t:'PROVA DI AVVIAMENTO AUTOMATICO DELLA POMPA (scheda 105)'},
+ {k:'b1',t:'Livello del carburante del motore diesel',u:'%'},
+ {k:'b2',t:'Livello dell’olio lubrificante del motore diesel',u:''},
+ {k:'b3',t:'Avviamento automatico simulato (pressione dell’acqua ridotta)'},
+ {k:'b4',t:'Pressione di avviamento registrata',u:'bar'},
+ {k:'b5',t:'Pressione dell’olio sulla motopompa diesel',u:'bar'},
+ {k:'b6',t:'Flusso dell’acqua attraverso l’impianto di raffreddamento'},
+ {s:'C',t:'PROVA DI RIAVVIO DEL MOTORE DIESEL (schede 105 e 53)'},
+ {k:'c1',t:'Motore in funzione 20 min, arresto e riavvio da pulsante manuale',u:'min'},
+ {k:'c2',t:'Livello dell’acqua nel circuito primario di raffreddamento'},
+ {k:'c3',t:'Temperatura del motore durante la prova',u:'°C'},
+ {k:'c4',t:'Pressione dell’olio durante la prova (dove c’è il manometro)',u:'bar'},
+ {k:'c5',t:'Flusso del refrigerante durante la prova'},
+ {k:'c6',t:'Tubazioni dell’olio e ispezione generale: nessuna perdita di carburante o di liquido refrigerante'}];
+const mpWeek=dt=>{const d=new Date((dt||'')+'T12:00:00');if(isNaN(d))return 1;const t=new Date(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())),n=t.getUTCDay()||7;t.setUTCDate(t.getUTCDate()+4-n);const y0=new Date(Date.UTC(t.getUTCFullYear(),0,1));return Math.min(52,Math.max(1,Math.ceil(((t-y0)/864e5+1)/7)))};
+function mpPdf(P,sigT,sigR){
+  const doc=new jspdf.jsPDF({unit:'mm',format:'a4'}),M=12,W=186,G=[170,170,170],CO=[229,97,78],PB=287;let y=9;
+  doc.setLineHeightFactor(1.25);doc.setLineWidth(.25);
+  const hdr=()=>{
+    try{doc.addImage(LOGO,'PNG',M,y,19.8,22)}catch(e){}
+    const hc=(x,L)=>L.forEach((s,i)=>{doc.setFont('helvetica',i==0&&L.bold?'bold':'normal');doc.setFontSize(7.2);doc.setTextColor(i==0?30:70);doc.text(s,x,y+3.2+i*3.1)});
+    const c1=['Dussmann Service S.r.l.','Via Cile, 10','35127 Padova Z.I. Sud','Tel. +39 049 8700500 r.a.','Fax +39 049 8700684'];c1.bold=1;hc(M+30,c1);
+    const c2=['Sede Legale','Via San Gregorio, 55','20124 Milano','','www.dussmann.it'];c2.bold=1;hc(M+79,c2);
+    const c3=['Reg. Imprese Milano','CF e P.IVA 00124140211','Rea Milano 1578661','Cap. Soc. Euro 20.000.000'];hc(M+113,c3);
+    hc(M+157,['ISO 9001:2015','ISO 14001:2015','ISO 22005:2008','ISO 22000:2005','EMAS · SA8000','OHSAS 18001:2007','ANMDO-IQC']);
+    y+=25;doc.setDrawColor(...CO);doc.setLineWidth(.9);doc.line(M,y,M+W,y);doc.setLineWidth(.25);y+=3.5;
+    doc.setFillColor(...CO);doc.roundedRect(M,y,W,9.5,2,2,'F');
+    doc.setFont('helvetica','bolditalic');doc.setFontSize(14.5);doc.setTextColor(255);doc.text('Bolla di Lavoro attività programmata',105,y+6.5,{align:'center'});y+=9.5+4};
+  const lab=(s,x,yy)=>{doc.setFont('helvetica','bold');doc.setFontSize(7);doc.setTextColor(229,97,78);doc.text(s.toUpperCase(),x+2.5,yy+4)};
+  const cell=(x,yy,w,h,l,v,sz,bold)=>{doc.setDrawColor(...G);doc.setLineWidth(.25);doc.rect(x,yy,w,h);lab(l,x,yy);
+    doc.setFont('helvetica',bold?'bold':'normal');doc.setTextColor(0);let s=sz||11,t;
+    for(;;){doc.setFontSize(s);t=doc.splitTextToSize(v,w-5);if(t.length*s*.3528*1.25<=h-6.2||s<=7)break;s-=.5}
+    doc.text(t,x+2.5,yy+8.7)};
+  hdr();
+  const dt=(P.dt||'').split('-').reverse().join('/'),RH=10.8,wk=P.wk||mpWeek(P.dt);
+  cell(M,y,66,RH,'Esecutore','Dussmann Service S.r.l.',10.5,1);cell(M+66,y,24,RH,'Commessa','K317',10.5,1);cell(M+90,y,36,RH,'Data intervento',dt,10.5,1);cell(M+126,y,60,RH,'Orario intervento',(P.hi||P.hf)?((P.hi||'--:--')+' – '+(P.hf||'--:--')):'',10.5);y+=RH;
+  cell(M,y,W,RH,'Mittente','Centro Commerciale Belpo — Via Emilia 100, San Rocco al Porto (LO)',10.5);y+=RH;
+  cell(M,y,38,RH,'Impianto','ANTINCENDIO',10.5);cell(M+38,y,98,RH,'Componente','GRUPPO PRESSURIZZAZIONE · MOTOPOMPE',10.5,1);cell(M+136,y,50,RH,'Frequenza','Settimanale · Sett. '+wk+'/52',10.5);y+=RH+3;
+  /* tabella delle prove */
+  const FS=8.5,LH=FS*.3528*1.25,CA=96,CP=30,FOOT=66;let first=true;
+  const pg2=()=>{doc.addPage();y=12;first=false;doc.setFont('helvetica','bolditalic');doc.setFontSize(9);doc.setTextColor(90);doc.text('Prove motopompe settimanali · K317 · '+dt+' · segue',M,y+2);y+=6};
+  const need=h=>{if(y+h>PB-FOOT){pg2();thead()}};
+  const ck=(x,yy,on,s)=>{s=s||3.8;doc.setDrawColor(0);doc.setLineWidth(.3);doc.rect(x,yy,s,s);if(on){doc.setLineWidth(.75);doc.line(x+.7,yy+.7,x+s-.7,yy+s-.7);doc.line(x+s-.7,yy+.7,x+.7,yy+s-.7)}doc.setLineWidth(.25)};
+  const thead=()=>{const h=5.6;doc.setFillColor(...CO);doc.rect(M,y,CA,h,'F');for(let i=0;i<MPN;i++)doc.rect(M+CA+i*CP,y,CP,h,'F');
+    doc.setFont('helvetica','bold');doc.setFontSize(8);doc.setTextColor(255);doc.text('ATTIVITÀ DA ESEGUIRE E REGISTRARE',M+2,y+4.1);
+    for(let i=0;i<MPN;i++)doc.text('Motopompa '+(i+1),M+CA+i*CP+CP/2,y+4.1,{align:'center'});y+=h};
+  need(12);if(first)thead();
+  const sect=t=>{need(4.8+7);doc.setFillColor(251,228,223);doc.rect(M,y,W,4.8,'F');doc.setDrawColor(...G);doc.rect(M,y,W,4.8);doc.setFont('helvetica','bold');doc.setFontSize(8);doc.setTextColor(...CO);doc.text(t,M+2,y+3.4);y+=4.8};
+  const val=(s,x,yy,w,h)=>{let f=9;doc.setFont('helvetica','bold');doc.setTextColor(0);for(;;){doc.setFontSize(f);if(doc.getTextWidth(s)<=w||f<=6)break;f-=.5}doc.text(s,x,yy+h/2+f*.3528*.36)};
+  const ckOf=(k,i)=>{const c=(P.ck||{})[k];return Array.isArray(c)?!!c[i]:!!c};
+  const vOf=(k,i)=>{const v=(P.v||{})[k];return Array.isArray(v)?(v[i]||''):(v||'')};
+  MPI.forEach(it=>{
+    if(it.s){sect(it.s+' · '+it.t);return}
+    doc.setFont('helvetica','normal');doc.setFontSize(FS);
+    const tx=doc.splitTextToSize(it.t,CA-4);let vt=null;
+    if(it.c&&it.f){const o=(P.v||{})[it.k]||{},parts=it.f.map(([id,l,u])=>o[id]?l+' '+o[id]+(u?' '+u:''):'').filter(Boolean);vt=parts.join(' · ')}
+    const h=Math.max(6,tx.length*LH+2.5);need(h);
+    doc.setDrawColor(...G);doc.setLineWidth(.25);doc.rect(M,y,CA,h);
+    if(it.c)doc.rect(M+CA,y,CP*MPN,h);else for(let i=0;i<MPN;i++)doc.rect(M+CA+i*CP,y,CP,h);
+    doc.setFont('helvetica','normal');doc.setFontSize(FS);doc.setTextColor(0);
+    doc.text(tx,M+2,y+(h-(tx.length-1)*LH)/2+FS*.3528*.34);
+    if(it.c){ck(M+CA+3,y+(h-3.8)/2,ckOf(it.k,0));
+      if(vt)val(vt,M+CA+9.5,y,CP*MPN-12,h)}
+    else for(let i=0;i<MPN;i++){const x=M+CA+i*CP;const v=vOf(it.k,i);
+      if(it.u!==undefined){ck(x+2.2,y+(h-3.8)/2,ckOf(it.k,i));val(v?(v+(it.u?' '+it.u:'')):'',x+7.8,y,CP-9,h)}
+      else ck(x+(CP-3.8)/2,y+(h-3.8)/2,ckOf(it.k,i))}
+    y+=h});
+  /* esito, richiesta intervento, note */
+  y+=2.5;const EH=14.5;if(y+EH+2.5+17+31>PB)pg2();
+  doc.setDrawColor(...G);doc.setLineWidth(.25);doc.rect(M,y,93,EH);doc.rect(M+93,y,93,EH);lab('Esito complessivo',M,y);lab('Richiesta intervento',M+93,y);
+  const ckl=(x,yy,on,l)=>{doc.setDrawColor(0);doc.setLineWidth(.4);doc.rect(x,yy-4.2,5.5,5.5);if(on){doc.setLineWidth(.9);doc.line(x+.9,yy-3.3,x+4.6,yy+.4);doc.line(x+4.6,yy-3.3,x+.9,yy+.4)}doc.setLineWidth(.25);doc.setFont('helvetica',on?'bold':'normal');doc.setFontSize(11);doc.setTextColor(0);doc.text(l,x+8,yy+.2)};
+  ckl(M+4,y+11.4,P.es=='P','Positivo');ckl(M+48,y+11.4,P.es=='N','Negativo');ckl(M+97,y+11.4,!!P.iv,'Sì');ckl(M+141,y+11.4,!P.iv,'No');y+=EH+2.5;
+  const ntx=(P.nt||'').trim(),NMIN=17,room=PB-y-26,nh=Math.max(NMIN,Math.min(room,ntx?9+Math.ceil(ntx.length/88)*4.6:NMIN));
+  doc.setDrawColor(...G);doc.rect(M,y,W,nh);lab('Note / anomalie',M,y);
+  doc.setFont('helvetica','normal');doc.setFontSize(10);doc.setTextColor(0);
+  const nl=doc.splitTextToSize(ntx,W-5),ml=Math.floor((nh-8)/(10*.3528*1.25));doc.text(nl.slice(0,ml),M+2.5,y+9);
+  const by=Math.min(y+nh+25,PB-2),cw=W/2-4;doc.setDrawColor(0);doc.setLineWidth(.3);
+  [[M,sigT,'Esecutore'+(P.tec?' — '+P.tec:'')],[M+W/2+4,sigR,'Per presa visione — Responsabile']].forEach(([x,im,l])=>{
+    if(im){const big=x>M+10,hh=big?24:19,ww=big?48:52;fit(doc,im,x+(cw-ww)/2,by-hh-1,ww,hh)}doc.line(x,by,x+cw,by);doc.setFont('helvetica','normal');doc.setFontSize(9);doc.setTextColor(60);doc.text(l,x,by+4.5)});
+  return doc}
+/* ===== PROVE MOTOPOMPE SETTIMANALI: elenco, modulo, salvataggio su Drive (Antincendio › GRUPPO PRESSURIZZAZIONE › Settimanale) ===== */
+S.mp=S.mp||[];
+let MP=null,MPBUSY=false,MPT=0,MPOK={},MPMISS={},MPSYNC=false,MPLAST=null,MPQ=null,MPCF=0;
+const MPCOMP='GRUPPO PRESSURIZZAZIONE',MPFR='settimanale';
+const mpFile=P=>'K317 Antincendio motopompe settimanale '+dmy3(P.dt)+'.pdf';
+const mpCk=(P,k,i)=>{const c=(P.ck||{})[k];return Array.isArray(c)?!!c[i]:!!c};
+function mpCount(P){let d=0,t=0;MPI.forEach(it=>{if(it.s)return;if(it.c){t++;if(mpCk(P,it.k,0))d++}else for(let i=0;i<MPN;i++){t++;if(mpCk(P,it.k,i))d++}});return[d,t]}
+function mpNew(){const L=S.mp.filter(x=>x.tec).sort((a,b)=>(b.ts||0)-(a.ts||0))[0]||{},t=today();
+  return{id:'mp'+Date.now().toString(36)+Math.random().toString(36).slice(2,5),ts:Date.now(),dt:t,hi:'',hf:'',tec:S.tec||L.tec||'',es:'',iv:false,nt:'',ck:{},v:{},wk:mpWeek(t),fn:'',sv:0,dr:0}}
+function mpOpenA(id){const a=ciE('a','',{href:'https://drive.google.com/drive/folders/'+id,target:'_blank',rel:'noopener'});document.body.append(a);a.click();a.remove()}
+async function mpOpenFolder(){
+  try{const mcp=await claude.use('mcp');if(!mcp)throw 0;
+    const ir=await find(mcp,ROOT,IMPID['01']),cf=ir&&await find(mcp,ir,MPCOMP),pid=cf&&await find(mcp,cf,FN(MPFR));
+    if(!pid){msg('Cartella non trovata su Drive');return}mpOpenA(pid)}
+  catch(x){msg('Drive non raggiungibile')}}
+function mpBack(){if(MP&&!MP.sv&&!MP.dirty){const i=S.mp.indexOf(MP);if(i>=0)S.mp.splice(i,1);save()}
+  MP=null;MPCF=0;mpList();mpPush()}
+function mpDirty(){if(!MP)return;MP.dirty=1;MP.ts=Date.now();clearTimeout(MPT);MPT=setTimeout(save,500)}
+const mpEs=P=>P.es=='P'?'Positivo':P.es=='N'?'Negativo':'senza esito';
+function mpBadge(P){if(!P.sv)return'bozza · non su Drive';
+  if(P.dr==2)return'⏳ in coda: parte da sola quando Drive è raggiungibile';
+  return(MPMISS[P.id]?'⚠ non trovata su Drive':MPOK[P.id]?'☁ su Drive ✓':'☁ su Drive · da verificare')+(P.dirty?' · modificata dopo il PDF':'')}
+function mpStatus(){if(MPSYNC)return'Controllo Drive…';if(!MPLAST)return'';return MPLAST.ok?'Controllato su Drive alle '+new Date(MPLAST.t).toTimeString().slice(0,5)+' ✓':'Drive non raggiungibile: controllo non riuscito'}
+function mpList(){MP=null;const b=$('mpc');b.innerHTML='';$('mpb').onclick=()=>$('mpv').style.display='none';
+  const h=ciE('div','card');h.append(ciE('h3','',{textContent:'Prove motopompe settimanali'}),
+    ciE('div','mu',{textContent:'Una sola bolla con i controlli delle schede 1, 105 e 53 per le '+MPN+' motopompe. Il PDF si salva su Drive in Antincendio › GRUPPO PRESSURIZZAZIONE › Settimanale.'}),
+    ciE('div','mu',{id:'mpst',textContent:mpStatus(),style:'margin-top:6px'}),
+    ciE('div','mu',{textContent:DBR?'Le prove sono salvate su Drive: le ritrovi da qualsiasi dispositivo.':'Non sincronizzate: le prove restano solo su questo dispositivo.',style:'margin-top:4px'}));b.append(h);
+  if(MPQ&&MPQ.length){const a=ciE('div','card',{style:'border:2px solid var(--ko)'});a.append(ciE('b','',{textContent:'⚠ '+MPQ.length+' prove non hanno più il PDF su Drive. Le tolgo dall’app?'}));
+    const r=ciE('div','',{style:'display:flex;gap:8px;margin-top:8px'}),y=ciE('button','pr',{textContent:'Conferma: le tolgo',style:'flex:1;padding:10px'}),n=ciE('button','',{textContent:'Ignora',style:'flex:1;padding:10px'});
+    y.onclick=()=>{const q=MPQ||[];MPQ=null;q.forEach(id=>{const P=S.mp.find(x=>x.id==id);if(P)mpDrop(P,'confermata')});save();mpList();msg(q.length+' prove tolte dall’app')};n.onclick=()=>{MPQ=null;mpList()};
+    r.append(y,n);a.append(r);b.append(a)}
+  const sn=mpSnapGet();
+  if(sn.length){const a=ciE('div','card');a.append(ciE('div','mu',{textContent:sn.length+(sn.length>1?' prove tolte':' prova tolta')+' perché non più su Drive (ultimi 7 giorni).'}));const rb=ciE('button','',{textContent:'Ripristina come bozze',style:'width:100%;padding:12px;margin-top:8px;border-radius:12px'});rb.onclick=mpRestore;a.append(rb);b.append(a)}
+  const nb=ciE('button','go',{textContent:'＋ Nuova prova motopompe'});nb.onclick=()=>{MP=mpNew();S.mp.push(MP);save();mpForm()};b.append(nb);
+  const L=S.mp.slice().sort((a,c)=>String(c.dt||'').localeCompare(String(a.dt||''))||(c.ts||0)-(a.ts||0));
+  if(!L.length)b.append(ciE('p','mu',{textContent:'Nessuna prova ancora.',style:'text-align:center;margin-top:14px'}));
+  L.forEach(P=>{const bt=[];
+    if(P.sv&&P.dr!=2){const o=ciE('button','gb',{textContent:'D',title:'Apri la cartella su Drive'});o.onclick=e=>{e.stopPropagation();mpOpenFolder()};bt.push(o)}
+    const c=ciE('button','cb',{textContent:'C',title:'Cancella'});let arm=0;c.onclick=e=>{e.stopPropagation();if(!arm||Date.now()-arm>4000){arm=Date.now();c.classList.add('arm');c.textContent='Sicuro?';msg('Tocca ancora per cancellare la prova e il suo PDF su Drive');setTimeout(()=>{if(Date.now()-arm>=3900){arm=0;c.classList.remove('arm');c.textContent='C'}},4000);return}arm=0;mpDel(P)};bt.push(c);
+    const [d,t]=mpCount(P);
+    b.append(rowCard(P.dt?dmy2(P.dt):'–','Prova motopompe · sett. '+(P.wk||mpWeek(P.dt))+' · '+mpEs(P),mpBadge(P)+' · '+d+'/'+t+' caselle'+(P.iv?' · richiesta intervento':'')+(P.tec?' · '+P.tec:''),bt,()=>{MP=P;MPCF=0;mpForm()}))})}
+async function mpDel(P){let extra='';
+  const i=S.mp.indexOf(P);if(i>=0)S.mp.splice(i,1);delete MPOK[P.id];delete MPMISS[P.id];
+  try{await qdel('mp|'+P.id)}catch(e){}
+  if(P.fn){const it={cod:'01',comp:MPCOMP,fr:MPFR,fn:P.fn};
+    try{const mcp=await claude.use('mcp');if(!mcp||!navigator.onLine)throw 0;await trashDrive(mcp,it);extra=' · PDF nel cestino di Drive'}
+    catch(e){S.pdel=(S.pdel||[]).concat([it]);extra=' · il PDF su Drive verrà tolto appena c’è connessione'}}
+  mpDbDel(P.id);save();refreshQ();mpList();msg('Prova cancellata'+extra)}
+function mpForm(){const P=MP,b=$('mpc');b.innerHTML='';$('mpb').onclick=mpBack;P.ck=P.ck||{};P.v=P.v||{};
+  const sec=t=>{const c=ciE('div','card');if(t)c.append(ciE('h3','',{textContent:t}));b.append(c);return c};
+  const lab=(c,t)=>c.append(ciE('div','mu',{textContent:t,style:'margin:8px 0 3px'}));
+  const cnt=()=>{const [d,t]=mpCount(P);document.querySelectorAll('.mpcn').forEach(e=>e.textContent='Caselle spuntate: '+d+' su '+t)};
+  const K=(get,set,txt)=>{const g=ciE('button','mpk');const paint=()=>{const o=!!get();g.classList.toggle('on',o);g.textContent=(o?'✔':'☐')+(txt?' '+txt:'')};paint();g.onclick=()=>{set(!get());paint();cnt();mpDirty()};return g};
+  const ckSet=(k,i,v,one)=>{if(one){P.ck[k]=v;return}const a=Array.isArray(P.ck[k])?P.ck[k]:[false,false,false];a[i]=v;P.ck[k]=a};
+  const vSet=(k,i,s)=>{const a=Array.isArray(P.v[k])?P.v[k]:['','',''];a[i]=s;P.v[k]=a};
+  const fSet=(k,id,s)=>{const o=(P.v[k]&&!Array.isArray(P.v[k]))?P.v[k]:{};o[id]=s;P.v[k]=o};
+  const inp=(val,ph,fn,dec)=>{const i=ciE('input','',{value:val||'',placeholder:ph});if(dec)i.setAttribute('inputmode','decimal');i.setAttribute('autocomplete','off');i.oninput=()=>{fn(i.value);mpDirty()};return i};
+  /* testata */
+  let c=sec('Prova settimanale');
+  c.append(ciE('div','mu',{textContent:'Antincendio · Gruppo pressurizzazione · '+MPN+' motopompe. Spunta le caselle e scrivi i valori che leggi.'}));
+  const cn0=ciE('div','mu mpcn',{style:'margin-top:6px;font-weight:700'});c.append(cn0);
+  lab(c,'Data della prova');const wk=ciE('div','mu',{style:'margin-top:4px'});
+  const d=ciE('input','',{type:'date',value:P.dt||''});d.style.width='100%';const upd=()=>{wk.textContent='Settimana '+mpWeek(P.dt)+'/52 · il PDF si chiama '+(P.dt?mpFile(P):'…')};d.oninput=()=>{P.dt=d.value;P.wk=mpWeek(P.dt);upd();mpDirty()};c.append(d,wk);upd();
+  const r=ciE('div','',{style:'display:flex;gap:8px'}),w1=ciE('div','',{style:'flex:1'}),w2=ciE('div','',{style:'flex:1'});
+  lab(w1,'Ora inizio');lab(w2,'Ora fine');
+  const t1=ciE('input','',{type:'time',value:P.hi||''}),t2=ciE('input','',{type:'time',value:P.hf||''});t1.style.width=t2.style.width='100%';t1.oninput=()=>{P.hi=t1.value;mpDirty()};t2.oninput=()=>{P.hf=t2.value;mpDirty()};w1.append(t1);w2.append(t2);r.append(w1,w2);c.append(r);
+  lab(c,'Tecnico');const dl=ciE('datalist','',{id:'mptl'});Object.keys(S.T||{}).concat(S.tec?[S.tec]:[]).filter((v,i,a)=>v&&a.indexOf(v)==i).forEach(n=>dl.append(ciE('option','',{value:n})));
+  const tc=ciE('input','',{value:P.tec||'',placeholder:'Nome del tecnico'});tc.style.width='100%';tc.setAttribute('list','mptl');c.append(dl,tc);
+  /* sezioni A/B/C */
+  MPI.forEach(it=>{
+    if(it.s){c=sec(it.s+' · '+it.t);return}
+    const w=ciE('div','mpi');w.append(ciE('div','',{textContent:it.t,style:'font-size:14px;line-height:1.3'}));
+    if(it.c){w.append(K(()=>mpCk(P,it.k,0),v=>ckSet(it.k,0,v,1),'Controllato'));
+      if(it.f){const g=ciE('div','mpg');g.style.gridTemplateColumns='repeat('+it.f.length+',1fr)';
+        it.f.forEach(([id,l,u])=>{const o=(P.v[it.k]&&!Array.isArray(P.v[it.k]))?P.v[it.k]:{};const col=ciE('div');col.append(ciE('div','mu',{textContent:l+(u?' · '+u:''),style:'font-size:11px;text-align:center'}),inp(o[id],u||'valore',s=>fSet(it.k,id,s),!!u));g.append(col)});w.append(g)}}
+    else{const g=ciE('div','mpg');
+      for(let i=0;i<MPN;i++){const col=ciE('div');col.append(ciE('div','mu',{textContent:'Motopompa '+(i+1),style:'font-size:11px;text-align:center'}),K(()=>mpCk(P,it.k,i),v=>ckSet(it.k,i,v,0),''));
+        if(it.u!==undefined){const a=Array.isArray(P.v[it.k])?P.v[it.k]:[];col.append(inp(a[i],it.u||'valore',s=>vSet(it.k,i,s),!!it.u))}
+        g.append(col)}w.append(g)}
+    c.append(w)});
+  /* esito */
+  c=sec('Esito');lab(c,'Esito complessivo');
+  const two=(opts,get,set)=>{const w=ciE('div','two');const bs=opts.map(([v,t])=>{const x=ciE('button',get()===v?'pr':'',{textContent:t});x.onclick=()=>{set(v);bs.forEach((y,j)=>y.className=opts[j][0]===get()?'pr':'');mpDirty()};w.append(x);return x});return w};
+  c.append(two([['P','Positivo'],['N','Negativo']],()=>P.es,v=>P.es=v));
+  lab(c,'Richiesta di intervento');c.append(two([[true,'Sì'],[false,'No']],()=>!!P.iv,v=>P.iv=v));
+  lab(c,'Note / anomalie');const nt=ciE('textarea','',{value:P.nt||'',placeholder:'facoltativo',rows:4});nt.style.width='100%';nt.oninput=()=>{P.nt=nt.value;mpDirty()};c.append(nt);
+  /* firme */
+  c=sec('Firme');const sg=ciE('div','mu');c.append(sg);
+  const sgu=()=>{const a=!!sigOf(P.tec),z=!!S.s2;sg.innerHTML='';[[a,'Firma esecutore'+(P.tec?' — '+P.tec:''),'manca: aggiungila in Menu › Firme e dati'],[z,'Firma responsabile (presa visione)','manca: aggiungila in Menu › Firme e dati']].forEach(([ok,l,m])=>{sg.append(ciE('div','',{textContent:(ok?'✔ ':'⚠ ')+l+(ok?' · stampata nel PDF':' · '+m),style:'margin:3px 0;color:'+(ok?'var(--ok)':'var(--ko)')}))})};
+  tc.oninput=()=>{P.tec=tc.value;mpDirty();sgu()};sgu();
+  /* azioni */
+  const cn1=ciE('div','mu mpcn',{style:'text-align:center;font-weight:700;margin:6px 0'});b.append(cn1);cnt();
+  const go=ciE('button','go',{textContent:'Crea PDF e salva su Drive',id:'mpgo'});go.onclick=()=>mpGo(true);b.append(go);
+  const dl2=ciE('button','',{textContent:'Solo scarica il PDF',style:'width:100%;padding:14px;margin-top:8px;border-radius:12px'});dl2.onclick=()=>mpGo(false);b.append(dl2);
+  if(P.sv&&P.dr!=2){const o=ciE('button','',{textContent:'Apri la cartella su Drive',style:'width:100%;padding:14px;margin-top:8px;border-radius:12px'});o.onclick=mpOpenFolder;b.append(o)}
+  $('mpv').scrollTop=0}
+/* consegna: Drive se possibile, altrimenti coda (parte da sola) */
+async function mpDeliver(P,b64){
+  JUST['mp|'+P.id]=Date.now();
+  const it={key:'mp|'+P.id,mp:1,mpid:P.id,fn:mpFile(P),repl:[P.fn].filter(Boolean),cod:'01',comp:MPCOMP,fr:MPFR,b64,ph:[]};
+  let mcp=null;try{mcp=await claude.use('mcp')}catch(e){}
+  if(!mcp)return{w:'Drive non collegato'};
+  try{if(!navigator.onLine)throw{code:'offline'};msg('Salvo su Drive…');await toDrive(mcp,it);mpMark(P.id,1,it.fn);return{ok:1,fn:it.fn}}
+  catch(e){const c=e&&e.code;
+    if(!navigator.onLine||!c||['offline','server_unavailable','upstream_error','rate_limited','verify_failed','needs_reauth'].includes(c)){
+      try{await qput(it);mpMark(P.id,2);refreshQ();return{q:1}}catch(e2){}}
+    return{w:c=='approval_required'?'Drive: serve il consenso Google':'Drive non raggiungibile'}}}
+function mpMark(id,v,fn){const P=S.mp.find(x=>x.id==id);if(!P)return;P.dr=v;P.sv=1;P.ts=Date.now();if(fn)P.fn=fn;
+  if(v==1){P.svt=Date.now();MPOK[id]=1;delete MPMISS[id];delete P.dirty}else delete MPOK[id];
+  save();mpPush();mpRefresh()}
+async function mpGo(drive){const P=MP;if(!P||MPBUSY)return;
+  if(!P.dt){msg('Scegli la data della prova');return}
+  if(!P.es){msg('Scegli l’esito: Positivo o Negativo');return}
+  const [dn,tt]=mpCount(P),go=$('mpgo');
+  if(P.es=='P'&&dn<tt&&!(MPCF&&Date.now()-MPCF<15000)){MPCF=Date.now();msg('Mancano '+(tt-dn)+' caselle: se è giusto così tocca ancora per creare il PDF');return}
+  MPCF=0;MPBUSY=true;if(go)go.disabled=true;
+  try{let doc;try{P.wk=mpWeek(P.dt);doc=mpPdf(P,sigOf(P.tec),S.s2)}catch(e){msg('Errore nel creare il PDF');return}
+    const blob=doc.output('blob'),b64=doc.output('datauristring').split(',')[1];let w='';
+    if(drive){const r=await mpDeliver(P,b64);
+      if(r.ok){P.ts=Date.now();save();MP=null;mpList();msg('Salvata su Drive ✓ Antincendio › '+MPCOMP+' › '+FN(MPFR));return}
+      if(r.q){save();MP=null;mpList();msg('Senza rete: PDF in coda ⏳ — parte da solo appena Drive è raggiungibile');return}
+      w=r.w+' — scarico il PDF qui';msg(w);await new Promise(z=>setTimeout(z,1800))}
+    try{const dl=await claude.use('downloads');if(dl){await dl.save({filename:mpFile(P),data:blob});msg('PDF pronto ✓')}else saveLocal(mpFile(P),blob,'PDF creato ✓')}catch(e){if(!e||e.code!='declined')msg('Salvataggio non riuscito')}
+  }finally{MPBUSY=false;const b2=$('mpgo');if(b2)b2.disabled=false}}
+$('mmp').onclick=()=>{$('mn').classList.remove('on');mpList();showOv('mpv');mpRun(true)};
+/* ===== controllo con Drive: se un PDF sparisce da Drive la prova sparisce dall'app (con rete di sicurezza) ===== */
+const mpSnapGet=()=>{try{return JSON.parse(localStorage.getItem('bk317mp')||'[]').filter(x=>Date.now()-x.ts<6048e5)}catch(e){return[]}};
+function mpSnapAdd(P,why){const a=mpSnapGet();a.push({r:JSON.parse(JSON.stringify(P)),ts:Date.now(),why});try{localStorage.setItem('bk317mp',JSON.stringify(a.slice(-10)))}catch(e){}}
+function mpDrop(P,why){mpSnapAdd(P,why);const i=S.mp.indexOf(P);if(i>=0)S.mp.splice(i,1);delete MPOK[P.id];delete MPMISS[P.id];mpDbDel(P.id)}
+function mpRestore(){const a=mpSnapGet();a.forEach(x=>{const R=x.r;if(S.mp.some(y=>y.id==R.id))R.id='mp'+Date.now().toString(36)+Math.random().toString(36).slice(2,5);Object.assign(R,{sv:0,dr:0,fn:'',svt:0,dirty:1});S.mp.push(R)});try{localStorage.removeItem('bk317mp')}catch(e){}save();mpList();msg(a.length+(a.length>1?' bozze ripristinate':' bozza ripristinata')+': ricrea il PDF per rimetterle su Drive')}
+async function mpSync(){const res={removed:0,pending:0,ok:false};
+  if(MPSYNC||MPBUSY||!navigator.onLine)return res;
+  const L=S.mp.filter(x=>x.sv&&x.dr==1&&x.fn);
+  if(!L.length){MPLAST={t:Date.now(),ok:true};res.ok=true;return res}
+  MPSYNC=true;
+  try{const mcp=await claude.use('mcp');if(!mcp)throw{code:'server_not_connected'};
+    const F='application/vnd.google-apps.folder';
+    const rt=await mcp.callTool('Google Drive','search_files',{query:`title = 'Bolle K317' and mimeType = '${F}' and trashed = false`,excludeContentSnippets:true,pageSize:10},{cache:false});
+    const rf=rt&&rt.payload&&rt.payload.files;if(!rf||!rf.some(f=>f.id==ROOT))throw{code:'drive_unreadable'};
+    const sub=async(ids,t)=>{const o=[];for(const p of ids)(await dsearch(mcp,`parentId = '${p}' and title = '${t}' and mimeType = '${F}' and trashed = false`)).forEach(f=>o.push(f.id));return o};
+    const pids=await sub(await sub(await sub([ROOT],IMPID['01']),MPCOMP),FN(MPFR));
+    const names=new Set();for(const p of pids)(await dsearch(mcp,`parentId = '${p}' and mimeType = 'application/pdf' and trashed = false`)).forEach(f=>names.add(f.title));
+    const q=new Set();try{(await qall()).forEach(i=>q.add(i.key))}catch(e){}
+    const drops=[];let chk=0;MPMISS={};
+    for(const P of L){if(P===MP)continue;chk++;
+      if(names.has(P.fn)){MPOK[P.id]=1;continue}
+      delete MPOK[P.id];
+      if(q.has('mp|'+P.id)||Date.now()-(JUST['mp|'+P.id]||0)<18e4||(P.svt&&Date.now()-P.svt<18e4))continue;
+      if(!pids.length){MPMISS[P.id]=1;continue}
+      drops.push(P)}
+    if(drops.length>=3&&drops.length>=chk*.5){MPQ=drops.map(P=>P.id);res.pending=drops.length}
+    else{MPQ=null;drops.forEach(P=>{mpDrop(P,'pdf');res.removed++})}
+    save();res.ok=true;MPLAST={t:Date.now(),ok:true}}
+  catch(e){MPLAST={t:Date.now(),ok:false}}
+  MPSYNC=false;return res}
+async function mpRun(force,quiet){const sg=()=>S.mp.map(x=>x.id+(MPOK[x.id]?1:0)+(MPMISS[x.id]?'m':'')+x.dr).join()+'|'+(MPQ?MPQ.length:0);const a=sg();
+  const st=$('mpst');if(st&&!MPSYNC)st.textContent='Controllo Drive…';
+  const r=await mpSync(force);
+  if(r.removed&&!quiet)msg(r.removed+(r.removed>1?' prove non più su Drive: tolte dall’app':' prova non più su Drive: tolta dall’app'));
+  const e=$('mpv');if(e&&getComputedStyle(e).display!='none'&&!MP){if(sg()!=a){const sc=e.scrollTop;mpList();e.scrollTop=sc}else{const s2=$('mpst');if(s2)s2.textContent=mpStatus()}}
+  return r}
+/* ===== prove nel cloud (database condiviso): le stesse da qualsiasi telefono o browser ===== */
+const mpJ=P=>{const o=Object.assign({},P);delete o.rv;delete o.dirty;delete o.svt;o.sv=(P.dr==1||P.fn)?1:0;delete o.dr;return JSON.stringify(o)};
+let MPJ={},MPS={},MPPB=false;
+function mpRefresh(){const e=$('mpv');if(e&&getComputedStyle(e).display!='none'&&!MP){const sc=e.scrollTop;mpList();e.scrollTop=sc}}
+async function mpDbDel(id){delete MPJ[id];const c=DBR&&DBR.collection('motopompe');if(c){try{await c.doc(id).delete();return}catch(e){}}S.mdel=(S.mdel||[]).concat([id]);save()}
+async function mpPush(){const c=DBR&&DBR.collection('motopompe');if(!c||MPPB)return;MPPB=true;
+  try{for(const P of S.mp.slice()){if(!(P.sv||P.dirty))continue;const j=mpJ(P);if(MPJ[P.id]===j)continue;
+      P.rv=Date.now();const o=JSON.parse(j);o.rv=P.rv;
+      try{await c.doc(P.id).set(o);MPJ[P.id]=j;MPS[P.id]=Date.now()}catch(e){break}}}
+  finally{MPPB=false}}
+function mpDbInit(){const c=DBR&&DBR.collection('motopompe');if(!c)return;
+  (async()=>{for(const id of (S.mdel||[]).slice()){try{await c.doc(id).delete();S.mdel=(S.mdel||[]).filter(x=>x!=id);save()}catch(e){break}}})();
+  c.onSnapshot(snap=>{let ch=false,add=false;const seen=new Set();
+    snap.docs.forEach(x=>{const e=x.data();if(!e||!e.id)return;seen.add(e.id);if((S.mdel||[]).includes(e.id))return;e.dr=e.sv?1:0;
+      const P=S.mp.find(y=>y.id==e.id),j=mpJ(e);
+      if(!P){if(!e.sv)e.dirty=1;S.mp.push(e);MPJ[e.id]=j;MPS[e.id]=Date.now();ch=add=true}
+      else if(mpJ(P)===j){P.rv=e.rv;if(MPJ[e.id]===undefined){MPJ[e.id]=j;MPS[e.id]=Date.now()}}
+      else if(P!==MP&&(e.rv||0)>(P.rv||0)&&P.dr!=2){Object.keys(P).forEach(k=>delete P[k]);Object.assign(P,e);if(!P.sv)P.dirty=1;MPJ[e.id]=j;MPS[e.id]=Date.now();ch=true}});
+    /* cancellate da un altro dispositivo (o tolte perché non più su Drive) */
+    S.mp.slice().forEach(P=>{if(P!==MP&&MPJ[P.id]!==undefined&&!seen.has(P.id)&&Date.now()-(MPS[P.id]||0)>3e4){const i=S.mp.indexOf(P);if(i>=0)S.mp.splice(i,1);delete MPJ[P.id];delete MPOK[P.id];ch=true}});
+    if(ch){save();mpRefresh();if(add)setTimeout(()=>{try{mpRun(true,true)}catch(e){}},400)}},()=>{});
+  mpPush()}
+setInterval(()=>{if(DBR&&!document.hidden)mpPush()},5000);
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&DBR)mpPush()});
 </script><script>if('serviceWorker' in navigator&&location.protocol==='https:'||location.hostname==='localhost')navigator.serviceWorker.register('sw.js').catch(()=>{});</script>
 </body></html>
